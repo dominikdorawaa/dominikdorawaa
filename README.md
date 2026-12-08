@@ -26,9 +26,9 @@ A cybersecurity learning platform, built with two teammates. Java, Spring Boot, 
 [Live site](https://hackademy.app)    
 
 
-### [Meal Planner](https://github.com/dominikdorawaa/Meal-Planner)
+### [Mealories](https://github.com/dominikdorawaa/Mealories)
 
 App for planning meals, saving recipes and tracking calories. Java, Spring Boot, React, PostgreSQL.
 
-[Live site](https://meal-planner-eosin.vercel.app)
+[Live site](https://mealories.com)
 
